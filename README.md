@@ -1,6 +1,6 @@
 # Coins under a delisting warning on crypto exchanges
 
-As of December 28, 2026, 19:15 UTC, coins under an exchange's delisting warning: 37 on Binance; 19 on Bithumb; 8 on Upbit; 2 on GOPAX; 6 on MEXC.
+As of December 28, 2026, 21:15 UTC, coins under an exchange's delisting warning: 37 on Binance; 19 on Bithumb; 8 on Upbit; 2 on GOPAX; 6 on MEXC.
 
 Binance's Monitoring Tag, the investment warnings of Upbit, Bithumb and GOPAX (유의종목), MEXC's Assessment Zone and ST warning: which coins are under them now, since when, and which already have a last day of trading. Upbit and Bithumb: the exchanges' own marks from their public API, read every hour. The others: rebuilt from their notices. Updated here every three hours.
 
