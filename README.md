@@ -1,6 +1,6 @@
 # Coins under a delisting warning on crypto exchanges
 
-As of December 28, 2026, 06:15 UTC, coins under an exchange's delisting warning: 37 on Binance; 17 on Bithumb; 8 on Upbit; 2 on GOPAX; 6 on MEXC.
+As of December 28, 2026, 07:15 UTC, coins under an exchange's delisting warning: 37 on Binance; 19 on Bithumb; 8 on Upbit; 2 on GOPAX; 6 on MEXC.
 
 Binance's Monitoring Tag, the investment warnings of Upbit, Bithumb and GOPAX (유의종목), MEXC's Assessment Zone and ST warning: which coins are under them now, since when, and which already have a last day of trading. Upbit and Bithumb: the exchanges' own marks from their public API, read every hour. The others: rebuilt from their notices. Updated here every three hours.
 
@@ -65,12 +65,14 @@ Live: [coins at delisting risk](https://cryptomarkets.cc/delistings/risk) · [Up
 | [WIF](https://cryptomarkets.cc/listings/asset/wif) | [Mar 6, 2026](https://www.binance.com/en/support/announcement/detail/e56e5e6b33ad493c98a71189643ade4f) |  |
 | [ZIL](https://cryptomarkets.cc/listings/asset/zil) | [Nov 20, 2026](https://www.binance.com/en/support/announcement/1e39047366d44eeba508896a67314b4a) |  |
 
-## Bithumb: investment warning (유의종목), 17 coins
+## Bithumb: investment warning (유의종목), 19 coins
 
 | Coin | Since | Last day of trading |
 |---|---|---|
 | [0G](https://cryptomarkets.cc/listings/asset/0g) | [Nov 24, 2026](https://feed.bithumb.com/notice/1655799) |  |
+| [A8](https://cryptomarkets.cc/listings/asset/a8) | [Dec 28, 2026](https://feed.bithumb.com/notice/1656479) |  |
 | [ACE](https://cryptomarkets.cc/listings/asset/ace) | [Dec 11, 2026](https://feed.bithumb.com/notice/1656124) |  |
+| [ACH](https://cryptomarkets.cc/listings/asset/ach) | [Dec 28, 2026](https://feed.bithumb.com/notice/1656479) |  |
 | [AHT](https://cryptomarkets.cc/listings/asset/aht) |  | Jan 18, 2027 |
 | [AL](https://cryptomarkets.cc/listings/asset/al) |  |  |
 | [APE](https://cryptomarkets.cc/listings/asset/ape) | [Dec 3, 2026](https://feed.bithumb.com/notice/1656030) |  |
