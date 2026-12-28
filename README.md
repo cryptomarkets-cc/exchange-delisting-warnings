@@ -1,0 +1,141 @@
+# Coins under a delisting warning on crypto exchanges
+
+As of December 28, 2026, 06:15 UTC, coins under an exchange's delisting warning: 37 on Binance; 17 on Bithumb; 8 on Upbit; 2 on GOPAX; 6 on MEXC.
+
+Binance's Monitoring Tag, the investment warnings of Upbit, Bithumb and GOPAX (유의종목), MEXC's Assessment Zone and ST warning: which coins are under them now, since when, and which already have a last day of trading. Upbit and Bithumb: the exchanges' own marks from their public API, read every hour. The others: rebuilt from their notices. Updated here every three hours.
+
+Live: [coins at delisting risk](https://cryptomarkets.cc/delistings/risk) · [Upbit](https://cryptomarkets.cc/notices/tags/upbit-investment-warning) · [Bithumb](https://cryptomarkets.cc/notices/tags/bithumb-investment-warning) · [Binance](https://cryptomarkets.cc/notices/tags/binance-monitoring-tag) · [업비트 유의종목](https://cryptomarkets.cc/ko/notices/tags/upbit-investment-warning) · [빗썸 유의종목](https://cryptomarkets.cc/ko/notices/tags/bithumb-investment-warning)
+
+## Last day of trading already announced
+
+| Last day | Coin | Exchange |
+|---|---|---|
+| Jan 4, 2027 | PYR | Bithumb |
+| Jan 11, 2027 | MAPO | Bithumb |
+| Jan 11, 2027 | WAVES | Bithumb |
+| Jan 11, 2027 | WAVES | Upbit |
+| Jan 18, 2027 | AHT | Bithumb |
+| Jan 18, 2027 | AHT | Upbit |
+| Jan 18, 2027 | CVC | Bithumb |
+| Jan 18, 2027 | CVC | Upbit |
+| Jan 18, 2027 | REI | Bithumb |
+| Jan 18, 2027 | REI | Upbit |
+| Jan 25, 2027 | INIT | Bithumb |
+| Jan 25, 2027 | INIT | Upbit |
+
+## Binance: Monitoring Tag, 37 coins
+
+| Coin | Since | Last day of trading |
+|---|---|---|
+| [ACT](https://cryptomarkets.cc/listings/asset/act) | [Jun 18, 2026](https://binance.com/en/support/announcement/detail/2ce2c4973d85405a9bb5fffc475c99dc) |  |
+| [AVA](https://cryptomarkets.cc/listings/asset/ava) | [Sep 4, 2026](https://www.binance.com/en/support/announcement/detail/59c847eea19149369c3bf4b01edfa6df) |  |
+| [BANK](https://cryptomarkets.cc/listings/asset/bank) | [Nov 20, 2026](https://www.binance.com/en/support/announcement/1e39047366d44eeba508896a67314b4a) |  |
+| [BB](https://cryptomarkets.cc/listings/asset/bb) | [Dec 24, 2026](https://www.binance.com/en/support/announcement/detail/6c961615798340aa8106fecddc910861) |  |
+| [BICO](https://cryptomarkets.cc/listings/asset/bico) | [Oct 9, 2026](https://www.binance.com/en/support/announcement/detail/0dfee98051814fccb9f18ce49b8425bb) |  |
+| [BLUR](https://cryptomarkets.cc/listings/asset/blur) | [Jun 18, 2026](https://binance.com/en/support/announcement/detail/2ce2c4973d85405a9bb5fffc475c99dc) |  |
+| [COOKIE](https://cryptomarkets.cc/listings/asset/cookie) | [May 22, 2026](https://www.binance.com/en/support/announcement/detail/ca0f3a3ff83243b79102b4561c8ccdc2) |  |
+| [CVC](https://cryptomarkets.cc/listings/asset/cvc) | [Oct 9, 2026](https://www.binance.com/en/support/announcement/detail/0dfee98051814fccb9f18ce49b8425bb) |  |
+| [DODO](https://cryptomarkets.cc/listings/asset/dodo) | [May 22, 2026](https://www.binance.com/en/support/announcement/detail/ca0f3a3ff83243b79102b4561c8ccdc2) |  |
+| [GTC](https://cryptomarkets.cc/listings/asset/gtc) | [Mar 13, 2026](https://www.binance.com/en/support/announcement/detail/2448b786202948bea67d4cd66f66d208) |  |
+| [INIT](https://cryptomarkets.cc/listings/asset/init) | [Nov 20, 2026](https://www.binance.com/en/support/announcement/1e39047366d44eeba508896a67314b4a) |  |
+| [JOE](https://cryptomarkets.cc/listings/asset/joe) | [Dec 24, 2026](https://www.binance.com/en/support/announcement/detail/6c961615798340aa8106fecddc910861) |  |
+| [LSK](https://cryptomarkets.cc/listings/asset/lsk) | [Jul 24, 2026](https://www.binance.com/en/support/announcement/detail/12056a79b7f545a3aa03fa5031f77b16) |  |
+| [MANTRA](https://cryptomarkets.cc/listings/asset/mantra) | [Dec 24, 2026](https://www.binance.com/en/support/announcement/detail/6c961615798340aa8106fecddc910861) |  |
+| [MITO](https://cryptomarkets.cc/listings/asset/mito) | [Nov 20, 2026](https://www.binance.com/en/support/announcement/1e39047366d44eeba508896a67314b4a) |  |
+| [MOVE](https://cryptomarkets.cc/listings/asset/move) | [May 7, 2025](https://www.binance.com/en/support/announcement/detail/514e8ba0fef0462b97a8ce1506dc474d) |  |
+| [NOM](https://cryptomarkets.cc/listings/asset/nom) | [Apr 30, 2026](https://www.binance.com/en/support/announcement/detail/629b1970537e45b8801427d3de49a25b) |  |
+| [ONE](https://cryptomarkets.cc/listings/asset/one) | [Nov 20, 2026](https://www.binance.com/en/support/announcement/1e39047366d44eeba508896a67314b4a) |  |
+| [PORTAL](https://cryptomarkets.cc/listings/asset/portal) | [May 7, 2025](https://www.binance.com/en/support/announcement/detail/514e8ba0fef0462b97a8ce1506dc474d) |  |
+| [QI](https://cryptomarkets.cc/listings/asset/qi) | [Mar 13, 2026](https://www.binance.com/en/support/announcement/detail/2448b786202948bea67d4cd66f66d208) |  |
+| [QKC](https://cryptomarkets.cc/listings/asset/qkc) | [Jun 18, 2026](https://binance.com/en/support/announcement/detail/2ce2c4973d85405a9bb5fffc475c99dc) |  |
+| [RARE](https://cryptomarkets.cc/listings/asset/rare) | [Aug 11, 2026](https://www.binance.com/en/support/announcement/detail/1ec3ae2e21274a92858aa8cf58ae6c3a) |  |
+| [RESOLV](https://cryptomarkets.cc/listings/asset/resolv) | [Apr 14, 2026](https://www.binance.com/en/support/announcement/detail/f2286b6232434b31927ccd3e7187afd3) |  |
+| [RVN](https://cryptomarkets.cc/listings/asset/rvn) | [Dec 24, 2026](https://www.binance.com/en/support/announcement/detail/6c961615798340aa8106fecddc910861) |  |
+| [SAGA](https://cryptomarkets.cc/listings/asset/saga) | [Dec 24, 2026](https://www.binance.com/en/support/announcement/detail/6c961615798340aa8106fecddc910861) |  |
+| [SCR](https://cryptomarkets.cc/listings/asset/scr) | [Sep 4, 2026](https://www.binance.com/en/support/announcement/detail/59c847eea19149369c3bf4b01edfa6df) |  |
+| [SOPH](https://cryptomarkets.cc/listings/asset/soph) | [Aug 11, 2026](https://www.binance.com/en/support/announcement/detail/1ec3ae2e21274a92858aa8cf58ae6c3a) |  |
+| [STRAX](https://cryptomarkets.cc/listings/asset/strax) | [Dec 24, 2026](https://www.binance.com/en/support/announcement/detail/6c961615798340aa8106fecddc910861) |  |
+| [STX](https://cryptomarkets.cc/listings/asset/stx) | [Jul 24, 2026](https://www.binance.com/en/support/announcement/detail/12056a79b7f545a3aa03fa5031f77b16) |  |
+| [SYN](https://cryptomarkets.cc/listings/asset/syn) | [May 22, 2026](https://www.binance.com/en/support/announcement/detail/ca0f3a3ff83243b79102b4561c8ccdc2) |  |
+| [THE](https://cryptomarkets.cc/listings/asset/the) | [Nov 20, 2026](https://www.binance.com/en/support/announcement/1e39047366d44eeba508896a67314b4a) |  |
+| [TLM](https://cryptomarkets.cc/listings/asset/tlm) | [May 22, 2026](https://www.binance.com/en/support/announcement/detail/ca0f3a3ff83243b79102b4561c8ccdc2) |  |
+| [TNSR](https://cryptomarkets.cc/listings/asset/tnsr) | [Dec 24, 2026](https://www.binance.com/en/support/announcement/detail/6c961615798340aa8106fecddc910861) |  |
+| [TOWNS](https://cryptomarkets.cc/listings/asset/towns) | [Sep 4, 2026](https://www.binance.com/en/support/announcement/detail/59c847eea19149369c3bf4b01edfa6df) |  |
+| [WAXP](https://cryptomarkets.cc/listings/asset/waxp) | [Dec 24, 2026](https://www.binance.com/en/support/announcement/detail/6c961615798340aa8106fecddc910861) |  |
+| [WIF](https://cryptomarkets.cc/listings/asset/wif) | [Mar 6, 2026](https://www.binance.com/en/support/announcement/detail/e56e5e6b33ad493c98a71189643ade4f) |  |
+| [ZIL](https://cryptomarkets.cc/listings/asset/zil) | [Nov 20, 2026](https://www.binance.com/en/support/announcement/1e39047366d44eeba508896a67314b4a) |  |
+
+## Bithumb: investment warning (유의종목), 17 coins
+
+| Coin | Since | Last day of trading |
+|---|---|---|
+| [0G](https://cryptomarkets.cc/listings/asset/0g) | [Nov 24, 2026](https://feed.bithumb.com/notice/1655799) |  |
+| [ACE](https://cryptomarkets.cc/listings/asset/ace) | [Dec 11, 2026](https://feed.bithumb.com/notice/1656124) |  |
+| [AHT](https://cryptomarkets.cc/listings/asset/aht) |  | Jan 18, 2027 |
+| [AL](https://cryptomarkets.cc/listings/asset/al) |  |  |
+| [APE](https://cryptomarkets.cc/listings/asset/ape) | [Dec 3, 2026](https://feed.bithumb.com/notice/1656030) |  |
+| [CVC](https://cryptomarkets.cc/listings/asset/cvc) | [Nov 27, 2026](https://feed.bithumb.com/notice/1655884) | Jan 18, 2027 |
+| [FLUX](https://cryptomarkets.cc/listings/asset/flux) | [Dec 14, 2026](https://feed.bithumb.com/notice/1656143) |  |
+| [INIT](https://cryptomarkets.cc/listings/asset/init) | [Nov 27, 2026](https://feed.bithumb.com/notice/1655887) | Jan 25, 2027 |
+| [KAVA](https://cryptomarkets.cc/listings/asset/kava) | [Dec 17, 2026](https://feed.bithumb.com/notice/1656265) |  |
+| [MAPO](https://cryptomarkets.cc/listings/asset/mapo) |  | Jan 11, 2027 |
+| [MAY](https://cryptomarkets.cc/listings/asset/may) |  |  |
+| [PUMPBTC](https://cryptomarkets.cc/listings/asset/pumpbtc) | [Dec 16, 2026](https://feed.bithumb.com/notice/1656209) |  |
+| [PYR](https://cryptomarkets.cc/listings/asset/pyr) |  | Jan 4, 2027 |
+| [REI](https://cryptomarkets.cc/listings/asset/rei) | [Nov 27, 2026](https://feed.bithumb.com/notice/1655884) | Jan 18, 2027 |
+| [TAVA](https://cryptomarkets.cc/listings/asset/tava) |  |  |
+| [UOS](https://cryptomarkets.cc/listings/asset/uos) |  |  |
+| [WAVES](https://cryptomarkets.cc/listings/asset/waves) |  | Jan 11, 2027 |
+
+## Upbit: investment warning (유의종목), 8 coins
+
+| Coin | Since | Last day of trading |
+|---|---|---|
+| [0G](https://cryptomarkets.cc/listings/asset/0g) | [Nov 24, 2026](https://upbit.com/service_center/notice?id=6824) |  |
+| [AHT](https://cryptomarkets.cc/listings/asset/aht) | [Dec 8, 2026](https://upbit.com/service_center/notice?id=6871) | Jan 18, 2027 |
+| [APE](https://cryptomarkets.cc/listings/asset/ape) |  |  |
+| [CVC](https://cryptomarkets.cc/listings/asset/cvc) | [Nov 27, 2026](https://upbit.com/service_center/notice?id=6837) | Jan 18, 2027 |
+| [INIT](https://cryptomarkets.cc/listings/asset/init) | [Nov 27, 2026](https://upbit.com/service_center/notice?id=6839) | Jan 25, 2027 |
+| [KAVA](https://cryptomarkets.cc/listings/asset/kava) | [Dec 17, 2026](https://upbit.com/service_center/notice?id=6910) |  |
+| [REI](https://cryptomarkets.cc/listings/asset/rei) | [Nov 27, 2026](https://upbit.com/service_center/notice?id=6838) | Jan 18, 2027 |
+| [WAVES](https://cryptomarkets.cc/listings/asset/waves) | [Nov 10, 2026](https://upbit.com/service_center/notice?id=6762) | Jan 11, 2027 |
+
+## GOPAX: investment warning (유의종목), 2 coins
+
+| Coin | Since | Last day of trading |
+|---|---|---|
+| [APE](https://cryptomarkets.cc/listings/asset/ape) | [Dec 3, 2026](https://www.gopax.co.kr/notice/detail?id=2631) |  |
+| [SKY](https://cryptomarkets.cc/listings/asset/sky) | [Dec 23, 2026](https://www.gopax.co.kr/notice/detail?id=2646) |  |
+
+## MEXC: Assessment Zone and ST warning, 6 coins
+
+| Coin | Since | Last day of trading |
+|---|---|---|
+| [DIA](https://cryptomarkets.cc/listings/asset/dia) | [Dec 23, 2026](https://www.mexc.com/announcements/article/mexc-to-list-dia-dia-in-assessment-zone-17827791540499) |  |
+| [GEN](https://cryptomarkets.cc/listings/asset/gen) | [Dec 25, 2026](https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548) |  |
+| [KNTQ](https://cryptomarkets.cc/listings/asset/kntq) | [Nov 2, 2026](https://www.mexc.com/announcements/article/mexc-to-list-kinetiq-kntq-in-assessment-zone-17827791539509) |  |
+| [PEARL](https://cryptomarkets.cc/listings/asset/pearl) | [Nov 24, 2026](https://www.mexc.com/announcements/article/mexc-to-list-pearl-pearl-in-assessment-zone-17827791539927) |  |
+| [SANC](https://cryptomarkets.cc/listings/asset/sanc) | [Nov 13, 2026](https://www.mexc.com/announcements/article/mexc-to-list-sanctum-sanc-in-assessment-zone-17827791539732) |  |
+| [TRB](https://cryptomarkets.cc/listings/asset/trb) | [Dec 2, 2026](https://www.mexc.com/announcements/article/mexc-to-list-tellor-tributes-trb-in-assessment-zone-17827791540069) |  |
+
+An empty "since": the coin is under the warning and CryptoMarkets holds no notice about the start. A coin that has left the exchange is taken out.
+
+## What a warning means
+
+- The exchange is reviewing the coin. It can lift the warning, extend it or end trading; a warning is not a delisting.
+- When trading ends, withdrawals usually stay open for some weeks more: [deadlines by coin](https://cryptomarkets.cc/delistings/withdrawals).
+- Do you hold one of them? [Check your coins at once](https://cryptomarkets.cc/check), or get a [free message](https://cryptomarkets.cc/alerts) when an exchange warns about or removes one.
+
+## Files
+
+- [`data/warnings.csv`](data/warnings.csv): the tables above, one line a coin and exchange
+- [`data/history.csv`](data/history.csv): one reading a day, so that you can see when a coin came under a warning or left it
+- The same as JSON, no key: [cryptomarkets.cc/v1/notices/rosters](https://cryptomarkets.cc/v1/notices/rosters)
+
+## More open data
+
+- [crypto-delistings](https://github.com/cryptomarkets-cc/crypto-delistings): every announced delisting, with dates
+- [crypto-new-listings](https://github.com/cryptomarkets-cc/crypto-new-listings): new listings on 22 exchanges
+- [crypto-withdrawals-suspended](https://github.com/cryptomarkets-cc/crypto-withdrawals-suspended): coins with closed deposits or withdrawals
+
+Data: [CryptoMarkets](https://cryptomarkets.cc). Free to use with this link beside it.
