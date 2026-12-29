@@ -1,6 +1,6 @@
 # Coins under a delisting warning on crypto exchanges
 
-As of December 29, 2026, 05:20 UTC, coins under an exchange's delisting warning: 37 on Binance; 19 on Bithumb; 8 on Upbit; 2 on GOPAX; 6 on MEXC.
+As of December 29, 2026, 07:20 UTC, coins under an exchange's delisting warning: 37 on Binance; 19 on Bithumb; 8 on Upbit; 2 on GOPAX; 7 on MEXC.
 
 Binance's Monitoring Tag, the investment warnings of Upbit, Bithumb and GOPAX (유의종목), MEXC's Assessment Zone and ST warning: which coins are under them now, since when, and which already have a last day of trading. Upbit and Bithumb: the exchanges' own marks from their public API, read every hour. The others: rebuilt from their notices. Updated here every three hours.
 
@@ -109,12 +109,13 @@ Live: [coins at delisting risk](https://cryptomarkets.cc/delistings/risk) · [Up
 | [APE](https://cryptomarkets.cc/listings/asset/ape) | [Dec 3, 2026](https://www.gopax.co.kr/notice/detail?id=2631) |  |
 | [SKY](https://cryptomarkets.cc/listings/asset/sky) | [Dec 23, 2026](https://www.gopax.co.kr/notice/detail?id=2646) |  |
 
-## MEXC: Assessment Zone and ST warning, 6 coins
+## MEXC: Assessment Zone and ST warning, 7 coins
 
 | Coin | Since | Last day of trading |
 |---|---|---|
 | [DIA](https://cryptomarkets.cc/listings/asset/dia) | [Dec 23, 2026](https://www.mexc.com/announcements/article/mexc-to-list-dia-dia-in-assessment-zone-17827791540499) |  |
 | [GEN](https://cryptomarkets.cc/listings/asset/gen) | [Dec 25, 2026](https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548) |  |
+| [ICNT](https://cryptomarkets.cc/listings/asset/icnt) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-to-list-impossible-cloud-network-token-icnt-in-assessment-zone-17827791540599) |  |
 | [KNTQ](https://cryptomarkets.cc/listings/asset/kntq) | [Nov 2, 2026](https://www.mexc.com/announcements/article/mexc-to-list-kinetiq-kntq-in-assessment-zone-17827791539509) |  |
 | [PEARL](https://cryptomarkets.cc/listings/asset/pearl) | [Nov 24, 2026](https://www.mexc.com/announcements/article/mexc-to-list-pearl-pearl-in-assessment-zone-17827791539927) |  |
 | [SANC](https://cryptomarkets.cc/listings/asset/sanc) | [Nov 13, 2026](https://www.mexc.com/announcements/article/mexc-to-list-sanctum-sanc-in-assessment-zone-17827791539732) |  |
