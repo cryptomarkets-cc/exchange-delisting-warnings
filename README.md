@@ -1,6 +1,6 @@
 # Coins under a delisting warning on crypto exchanges
 
-As of December 31, 2026, 11:20 UTC, coins under an exchange's delisting warning: 37 on Binance; 20 on Bithumb; 9 on Upbit; 3 on GOPAX; 7 on MEXC.
+As of December 31, 2026, 19:45 UTC, coins under an exchange's delisting warning: 37 on Binance; 20 on Bithumb; 9 on Upbit; 3 on GOPAX; 49 on MEXC.
 
 Binance's Monitoring Tag, the investment warnings of Upbit, Bithumb and GOPAX (유의종목), MEXC's Assessment Zone and ST warning: which coins are under them now, since when, and which already have a last day of trading. Upbit and Bithumb: the exchanges' own marks from their public API, read every hour. The others: rebuilt from their notices. Updated here every three hours.
 
@@ -10,6 +10,23 @@ Live: [coins at delisting risk](https://cryptomarkets.cc/delistings/risk) · [Up
 
 | Last day | Coin | Exchange |
 |---|---|---|
+| Dec 31, 2026 | FRONG | MEXC |
+| Dec 31, 2026 | NLS | MEXC |
+| Dec 31, 2026 | P2P | MEXC |
+| Dec 31, 2026 | POIS | MEXC |
+| Dec 31, 2026 | PUSS | MEXC |
+| Jan 2, 2027 | ARCS | MEXC |
+| Jan 2, 2027 | AZERO | MEXC |
+| Jan 2, 2027 | BATON | MEXC |
+| Jan 2, 2027 | FLOAT | MEXC |
+| Jan 2, 2027 | GMEE | MEXC |
+| Jan 2, 2027 | LADYS | MEXC |
+| Jan 2, 2027 | ML | MEXC |
+| Jan 2, 2027 | PGPT | MEXC |
+| Jan 2, 2027 | RAIL | MEXC |
+| Jan 2, 2027 | RUJI | MEXC |
+| Jan 2, 2027 | STORJ | MEXC |
+| Jan 2, 2027 | TAG | MEXC |
 | Jan 4, 2027 | PYR | Bithumb |
 | Jan 11, 2027 | MAPO | Bithumb |
 | Jan 11, 2027 | WAVES | Bithumb |
@@ -113,17 +130,59 @@ Live: [coins at delisting risk](https://cryptomarkets.cc/delistings/risk) · [Up
 | [SKY](https://cryptomarkets.cc/listings/asset/sky) | [Dec 23, 2026](https://www.gopax.co.kr/notice/detail?id=2646) |  |
 | [VELO](https://cryptomarkets.cc/listings/asset/velo) | [Dec 31, 2026](https://www.gopax.co.kr/notice/detail?id=2654) |  |
 
-## MEXC: Assessment Zone and ST warning, 7 coins
+## MEXC: Assessment Zone and ST warning, 49 coins
 
 | Coin | Since | Last day of trading |
 |---|---|---|
+| [AGON](https://cryptomarkets.cc/listings/asset/agon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [AMGNON](https://cryptomarkets.cc/listings/asset/amgnon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [ARCS](https://cryptomarkets.cc/listings/asset/arcs) | [Dec 28, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-28-tag-2-2027-01-02) | Jan 2, 2027 |
+| [AZERO](https://cryptomarkets.cc/listings/asset/azero) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-29-float-9-2027-01-02) | Jan 2, 2027 |
+| [BATON](https://cryptomarkets.cc/listings/asset/baton) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-29-float-9-2027-01-02) | Jan 2, 2027 |
+| [BLKON](https://cryptomarkets.cc/listings/asset/blkon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [BOBO](https://cryptomarkets.cc/listings/asset/bobo) | [Dec 21, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-21-bobo-4) |  |
+| [CCD](https://cryptomarkets.cc/listings/asset/ccd) | [Dec 7, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-07-raca-3) |  |
+| [COSTON](https://cryptomarkets.cc/listings/asset/coston) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [CREPE1](https://cryptomarkets.cc/listings/asset/crepe1) | [Dec 21, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-21-bobo-4) |  |
 | [DIA](https://cryptomarkets.cc/listings/asset/dia) | [Dec 23, 2026](https://www.mexc.com/announcements/article/mexc-to-list-dia-dia-in-assessment-zone-17827791540499) |  |
+| [DISON](https://cryptomarkets.cc/listings/asset/dison) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [DSYNC](https://cryptomarkets.cc/listings/asset/dsync) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-29-dsync-1) |  |
+| [ENPHON](https://cryptomarkets.cc/listings/asset/enphon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [EQIXON](https://cryptomarkets.cc/listings/asset/eqixon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [FCELON](https://cryptomarkets.cc/listings/asset/fcelon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [FLOAT](https://cryptomarkets.cc/listings/asset/float) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-29-float-9-2027-01-02) | Jan 2, 2027 |
+| [FRONG](https://cryptomarkets.cc/listings/asset/frong) | [Dec 28, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-28-pois-4-2026-12-31) | Dec 31, 2026 |
+| [GALA](https://cryptomarkets.cc/listings/asset/gala) | [Dec 19, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-19-gala-1) |  |
 | [GEN](https://cryptomarkets.cc/listings/asset/gen) | [Dec 25, 2026](https://www.mexc.com/announcements/article/mexc-to-list-genlayer-gen-in-assessment-zone-17827791540548) |  |
+| [GMEE](https://cryptomarkets.cc/listings/asset/gmee) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-29-float-9-2027-01-02) | Jan 2, 2027 |
+| [HANDY](https://cryptomarkets.cc/listings/asset/handy) | [Dec 21, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-21-bobo-4) |  |
 | [ICNT](https://cryptomarkets.cc/listings/asset/icnt) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-to-list-impossible-cloud-network-token-icnt-in-assessment-zone-17827791540599) |  |
+| [ISRGON](https://cryptomarkets.cc/listings/asset/isrgon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
 | [KNTQ](https://cryptomarkets.cc/listings/asset/kntq) | [Nov 2, 2026](https://www.mexc.com/announcements/article/mexc-to-list-kinetiq-kntq-in-assessment-zone-17827791539509) |  |
+| [LADYS](https://cryptomarkets.cc/listings/asset/ladys) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-29-float-9-2027-01-02) | Jan 2, 2027 |
+| [MAON](https://cryptomarkets.cc/listings/asset/maon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [ML](https://cryptomarkets.cc/listings/asset/ml) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-29-float-9-2027-01-02) | Jan 2, 2027 |
+| [MXLON](https://cryptomarkets.cc/listings/asset/mxlon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [NLS](https://cryptomarkets.cc/listings/asset/nls) | [Dec 7, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-07-nls-1-2026-12-31) | Dec 31, 2026 |
+| [P2P](https://cryptomarkets.cc/listings/asset/p2p) | [Dec 28, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-28-pois-4-2026-12-31) | Dec 31, 2026 |
+| [PALMAI](https://cryptomarkets.cc/listings/asset/palmai) | [Dec 7, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-07-raca-3) |  |
 | [PEARL](https://cryptomarkets.cc/listings/asset/pearl) | [Nov 24, 2026](https://www.mexc.com/announcements/article/mexc-to-list-pearl-pearl-in-assessment-zone-17827791539927) |  |
+| [PGPT](https://cryptomarkets.cc/listings/asset/pgpt) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-29-float-9-2027-01-02) | Jan 2, 2027 |
+| [PNUT](https://cryptomarkets.cc/listings/asset/pnut) | [Dec 22, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-22-pnut-1) |  |
+| [POIS](https://cryptomarkets.cc/listings/asset/pois) | [Dec 28, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-28-pois-4-2026-12-31) | Dec 31, 2026 |
+| [PUSS](https://cryptomarkets.cc/listings/asset/puss) | [Dec 28, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-28-pois-4-2026-12-31) | Dec 31, 2026 |
+| [RACA](https://cryptomarkets.cc/listings/asset/raca) | [Dec 7, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-07-raca-3) |  |
+| [RAIL](https://cryptomarkets.cc/listings/asset/rail) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-29-float-9-2027-01-02) | Jan 2, 2027 |
+| [REGNON](https://cryptomarkets.cc/listings/asset/regnon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [RUJI](https://cryptomarkets.cc/listings/asset/ruji) | [Dec 14, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-14-ruji-1-2027-01-02) | Jan 2, 2027 |
 | [SANC](https://cryptomarkets.cc/listings/asset/sanc) | [Nov 13, 2026](https://www.mexc.com/announcements/article/mexc-to-list-sanctum-sanc-in-assessment-zone-17827791539732) |  |
+| [SPOTON](https://cryptomarkets.cc/listings/asset/spoton) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [STORJ](https://cryptomarkets.cc/listings/asset/storj) | [Dec 29, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-29-float-9-2027-01-02) | Jan 2, 2027 |
+| [TAG](https://cryptomarkets.cc/listings/asset/tag) | [Dec 28, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-28-tag-2-2027-01-02) | Jan 2, 2027 |
 | [TRB](https://cryptomarkets.cc/listings/asset/trb) | [Dec 2, 2026](https://www.mexc.com/announcements/article/mexc-to-list-tellor-tributes-trb-in-assessment-zone-17827791540069) |  |
+| [TWSTON](https://cryptomarkets.cc/listings/asset/twston) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
+| [TX](https://cryptomarkets.cc/listings/asset/tx) | [Dec 21, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-21-bobo-4) |  |
+| [TXNON](https://cryptomarkets.cc/listings/asset/txnon) | [Dec 10, 2026](https://www.mexc.com/announcements/article/mexc-announcement-on-st-warning-december-2026-17827791540061#st-2026-12-10-regnon-15) |  |
 
 An empty "since": the coin is under the warning and CryptoMarkets holds no notice about the start. A coin that has left the exchange is taken out.
 
