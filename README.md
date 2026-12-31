@@ -1,6 +1,6 @@
 # Coins under a delisting warning on crypto exchanges
 
-As of December 31, 2026, 01:20 UTC, coins under an exchange's delisting warning: 37 on Binance; 20 on Bithumb; 9 on Upbit; 2 on GOPAX; 7 on MEXC.
+As of December 31, 2026, 11:20 UTC, coins under an exchange's delisting warning: 37 on Binance; 20 on Bithumb; 9 on Upbit; 3 on GOPAX; 7 on MEXC.
 
 Binance's Monitoring Tag, the investment warnings of Upbit, Bithumb and GOPAX (유의종목), MEXC's Assessment Zone and ST warning: which coins are under them now, since when, and which already have a last day of trading. Upbit and Bithumb: the exchanges' own marks from their public API, read every hour. The others: rebuilt from their notices. Updated here every three hours.
 
@@ -22,6 +22,7 @@ Live: [coins at delisting risk](https://cryptomarkets.cc/delistings/risk) · [Up
 | Jan 18, 2027 | REI | Upbit |
 | Jan 25, 2027 | INIT | Bithumb |
 | Jan 25, 2027 | INIT | Upbit |
+| Feb 1, 2027 | FLUX | Bithumb |
 
 ## Binance: Monitoring Tag, 37 coins
 
@@ -77,7 +78,7 @@ Live: [coins at delisting risk](https://cryptomarkets.cc/delistings/risk) · [Up
 | [AL](https://cryptomarkets.cc/listings/asset/al) |  |  |
 | [APE](https://cryptomarkets.cc/listings/asset/ape) | [Dec 3, 2026](https://feed.bithumb.com/notice/1656030) |  |
 | [CVC](https://cryptomarkets.cc/listings/asset/cvc) | [Nov 27, 2026](https://feed.bithumb.com/notice/1655884) | Jan 18, 2027 |
-| [FLUX](https://cryptomarkets.cc/listings/asset/flux) | [Dec 14, 2026](https://feed.bithumb.com/notice/1656143) |  |
+| [FLUX](https://cryptomarkets.cc/listings/asset/flux) | [Dec 14, 2026](https://feed.bithumb.com/notice/1656143) | Feb 1, 2027 |
 | [INIT](https://cryptomarkets.cc/listings/asset/init) | [Nov 27, 2026](https://feed.bithumb.com/notice/1655887) | Jan 25, 2027 |
 | [KAVA](https://cryptomarkets.cc/listings/asset/kava) | [Dec 17, 2026](https://feed.bithumb.com/notice/1656265) |  |
 | [MAPO](https://cryptomarkets.cc/listings/asset/mapo) |  | Jan 11, 2027 |
@@ -104,12 +105,13 @@ Live: [coins at delisting risk](https://cryptomarkets.cc/delistings/risk) · [Up
 | [TAO](https://cryptomarkets.cc/listings/asset/tao) | [Dec 30, 2026](https://upbit.com/service_center/notice?id=6955) |  |
 | [WAVES](https://cryptomarkets.cc/listings/asset/waves) | [Nov 10, 2026](https://upbit.com/service_center/notice?id=6762) | Jan 11, 2027 |
 
-## GOPAX: investment warning (유의종목), 2 coins
+## GOPAX: investment warning (유의종목), 3 coins
 
 | Coin | Since | Last day of trading |
 |---|---|---|
 | [APE](https://cryptomarkets.cc/listings/asset/ape) | [Dec 3, 2026](https://www.gopax.co.kr/notice/detail?id=2631) |  |
 | [SKY](https://cryptomarkets.cc/listings/asset/sky) | [Dec 23, 2026](https://www.gopax.co.kr/notice/detail?id=2646) |  |
+| [VELO](https://cryptomarkets.cc/listings/asset/velo) | [Dec 31, 2026](https://www.gopax.co.kr/notice/detail?id=2654) |  |
 
 ## MEXC: Assessment Zone and ST warning, 7 coins
 
