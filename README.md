@@ -1,6 +1,6 @@
 # Coins under a delisting warning on crypto exchanges
 
-As of January 1, 2027, 01:45 UTC, coins under an exchange's delisting warning: 37 on Binance; 20 on Bithumb; 9 on Upbit; 3 on GOPAX; 44 on MEXC.
+As of January 1, 2027, 10:50 UTC, coins under an exchange's delisting warning: 37 on Binance; 20 on Bithumb; 9 on Upbit; 3 on GOPAX; 44 on MEXC.
 
 Binance's Monitoring Tag, the investment warnings of Upbit, Bithumb and GOPAX (유의종목), MEXC's Assessment Zone and ST warning: which coins are under them now, since when, and which already have a last day of trading. Upbit and Bithumb: the exchanges' own marks from their public API, read every hour. The others: rebuilt from their notices. Updated here every three hours.
 
@@ -35,6 +35,7 @@ Live: [coins at delisting risk](https://cryptomarkets.cc/delistings/risk) · [Up
 | Jan 25, 2027 | INIT | Bithumb |
 | Jan 25, 2027 | INIT | Upbit |
 | Feb 1, 2027 | FLUX | Bithumb |
+| Feb 1, 2027 | PUMPBTC | Bithumb |
 
 ## Binance: Monitoring Tag, 37 coins
 
@@ -95,10 +96,10 @@ Live: [coins at delisting risk](https://cryptomarkets.cc/delistings/risk) · [Up
 | [KAVA](https://cryptomarkets.cc/listings/asset/kava) | [Dec 17, 2026](https://feed.bithumb.com/notice/1656265) |  |
 | [MAPO](https://cryptomarkets.cc/listings/asset/mapo) |  | Jan 11, 2027 |
 | [MAY](https://cryptomarkets.cc/listings/asset/may) |  |  |
-| [PUMPBTC](https://cryptomarkets.cc/listings/asset/pumpbtc) | [Dec 16, 2026](https://feed.bithumb.com/notice/1656209) |  |
+| [PUMPBTC](https://cryptomarkets.cc/listings/asset/pumpbtc) | [Dec 16, 2026](https://feed.bithumb.com/notice/1656209) | Feb 1, 2027 |
 | [PYR](https://cryptomarkets.cc/listings/asset/pyr) |  | Jan 4, 2027 |
 | [REI](https://cryptomarkets.cc/listings/asset/rei) | [Nov 27, 2026](https://feed.bithumb.com/notice/1655884) | Jan 18, 2027 |
-| [TAO](https://cryptomarkets.cc/listings/asset/tao) |  |  |
+| [TAO](https://cryptomarkets.cc/listings/asset/tao) | [Dec 30, 2026](https://feed.bithumb.com/notice/1656507) |  |
 | [TAVA](https://cryptomarkets.cc/listings/asset/tava) |  |  |
 | [UOS](https://cryptomarkets.cc/listings/asset/uos) |  |  |
 | [WAVES](https://cryptomarkets.cc/listings/asset/waves) |  | Jan 11, 2027 |
